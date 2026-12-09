@@ -39,3 +39,5 @@ signing/
 /materials/
 /library/
 /build/*/
+/android/build/
+/android/app/build/
